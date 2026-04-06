@@ -1,0 +1,33 @@
+# Unity generated
+Library/
+Temp/
+Logs/
+Obj/
+Build/
+Builds/
+UserSettings/
+
+# Visual Studio
+*.sln
+*.csproj
+.vs/
+
+# APK
+*.apk
+*.aab
+
+# NRSDK / Plugins (reinstallable)
+Assets/NRSDK/
+Assets/NRSDK.meta
+Assets/Plugins/
+Assets/Plugins.meta
+
+# Music files (copyright)
+Assets/**/*.mp3
+Assets/**/*.mp3.meta
+Assets/**/*.wav
+Assets/**/*.wav.meta
+Assets/**/*.ogg
+Assets/**/*.ogg.meta
+Assets/Musics/
+Assets/Musics.meta
